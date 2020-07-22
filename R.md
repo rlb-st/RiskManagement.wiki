@@ -8,7 +8,6 @@
 
 
 # RStudio
-
 **später genauer beschreiben**
 * dplyr <-> conflicts plyr - You have loaded plyr after dplyr - this is likely to cause problems.
 If you need functions from both plyr and dplyr, please load plyr first, then dplyr:
@@ -21,11 +20,27 @@ If you need functions from both plyr and dplyr, please load plyr first, then dpl
 
 # R-Packages
 
+### useful packages for Data Analysis
+
+* library(readxl) # read data from BBG
+
+    https://cran.r-project.org/web/packages/readxl/readxl.pdf
+
+* library(dplyr) # manipulate data
+
+    https://www.rdocumentation.org/packages/dplyr/versions/0.7.8
+
+* library(zoo) # moving average
+* library(knitr) # create HTML report
+* library(kableExtra) # create nice looking HTML tables
+* library(plotly) # dynamic plots in R
+* library(RODBC) # connect to Access Database
+* library(htmltools)
+
 https://cran.r-project.org/web/packages/xts/vignettes/xts.pdf
 
-https://cran.r-project.org/web/packages/readxl/readxl.pdf
 
-https://www.rdocumentation.org/packages/dplyr/versions/0.7.8
+
 
 
 # R-Bloggers
