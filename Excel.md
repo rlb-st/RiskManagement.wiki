@@ -14,7 +14,9 @@ https://www.tabellenexperte.de/die-suche-nach-der-externen-verknuepfung/
 
 ##### Pivot Tables Gruppierung von Zahlen und Datumswerten
 
-https://www.youtube.com/watch?v=LNCA4Uj36Fs
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=LNCA4Uj36Fs
+" target="_blank"><img src="http://img.youtube.com/vi/LNCA4Uj36Fs/0.jpg" 
+alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 
 
 ##### Achsenbeschriftung Excel beidseitig
@@ -22,8 +24,13 @@ https://www.youtube.com/watch?v=LNCA4Uj36Fs
 
 ##### Matrix Formeln
 
-https://www.youtube.com/watch?v=dJRZmtRxAM8 
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=dJRZmtRxAM8
+" target="_blank"><img src="http://img.youtube.com/vi/dJRZmtRxAM8/0.jpg" 
+alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
+
 
 ##### String Functions
 
-https://www.youtube.com/watch?v=KJ1lnTZD7tM 
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=KJ1lnTZD7tM
+" target="_blank"><img src="http://img.youtube.com/vi/KJ1lnTZD7tM/0.jpg" 
+alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
