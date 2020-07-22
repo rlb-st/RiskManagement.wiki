@@ -39,4 +39,10 @@ https://www.r-bloggers.com/how-to-write-your-own-r-package-and-publish-it-on-cra
 
 https://stackoverflow.com/questions/16011790/add-missing-xts-zoo-data-with-linear-interpolation-in-r
 
+**R Markdown**
+
+https://bookdown.org/yihui/rmarkdown/
+
+https://slides.yihui.org/2019-dahshu-rmarkdown#27
+
 
