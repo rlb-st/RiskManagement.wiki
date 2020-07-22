@@ -9,6 +9,16 @@
 
 # RStudio General
 
+### Plotting with ggplot2
+
+1. <a href="http://www.youtube.com/watch?feature=player_embedded&v=HeqHMM4ziXA
+" target="_blank"><img src="http://img.youtube.com/vi/HeqHMM4ziXA/0.jpg" 
+alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
+
+2. <a href="http://www.youtube.com/watch?feature=player_embedded&v=n8kYa9vu1l8
+" target="_blank"><img src="http://img.youtube.com/vi/n8kYa9vu1l8/0.jpg" 
+alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
+
 
 ### Gather and Spread Functions (from tidyr)
 
@@ -21,6 +31,17 @@ alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=xFzSL2JHgko
 " target="_blank"><img src="http://img.youtube.com/vi/xFzSL2JHgko/0.jpg" 
 alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
+
+### 15 Tips on Making Better Use of R Markdown
+
+https://slides.yihui.org/2019-dahshu-rmarkdown#1
+
+
+### Quantitative Finance Applications
+
+#### Term Structure for Interest Rates
+https://blog.revolutionanalytics.com/2014/06/quantitative-finance-applications-in-r-6-constructing-a-term-structure-of-interest-rates-using-r-par.html
+https://www.r-bloggers.com/quantitative-finance-applications-in-r-7-constructing-a-term-structure-of-interest-rates-using-r-part-2-of-2/
 
 
 
@@ -77,7 +98,7 @@ _Linear Interpolation_
 https://stackoverflow.com/questions/16011790/add-missing-xts-zoo-data-with-linear-interpolation-in-r
 
 
-_reshaping Data from long to wide format_
+_Reshaping data from long to wide format_
 
 https://stackoverflow.com/questions/5890584/how-to-reshape-data-from-long-to-wide-format
 https://uc-r.github.io/tidyr
