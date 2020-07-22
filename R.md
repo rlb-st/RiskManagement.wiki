@@ -1,3 +1,12 @@
+##### Contents  
+[R Studio](#rstudio)  
+[R Packages](#r-packages)  
+[R-Bloggers](#r-bloggers)    
+[Stackoverflow](#stackoverflow)   
+[R Markdown](#r-markdown)  
+[Hints](#hints)  
+
+
 # RStudio
 
 **später genauer beschreiben**
@@ -10,7 +19,7 @@ If you need functions from both plyr and dplyr, please load plyr first, then dpl
 - tidyverse
 
 
-# R Packages
+# R-Packages
 
 https://cran.r-project.org/web/packages/xts/vignettes/xts.pdf
 
@@ -19,7 +28,7 @@ https://cran.r-project.org/web/packages/readxl/readxl.pdf
 https://www.rdocumentation.org/packages/dplyr/versions/0.7.8
 
 
-# R-bloggers
+# R-Bloggers
 
 https://www.r-bloggers.com/writing-functions-to-automate-repetitive-plotting-tasks-in-ggplot2/
 
@@ -35,7 +44,7 @@ https://www.r-bloggers.com/how-to-write-your-own-r-package-and-publish-it-on-cra
 
 https://stackoverflow.com/questions/16011790/add-missing-xts-zoo-data-with-linear-interpolation-in-r
 
-# R Markdown
+# R-Markdown
 
 https://bookdown.org/yihui/rmarkdown/
 
