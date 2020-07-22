@@ -61,22 +61,25 @@ _noch einzufügen:_
 
 ### Useful packages for Data Analysis
 
-* library(readxl):  read data from Excel
-
+* library(readxl):  read data from Excel    
     https://cran.r-project.org/web/packages/readxl/readxl.pdf
 
-* library(dplyr): manipulate data
-
+* library(dplyr): manipulate data    
     https://www.rdocumentation.org/packages/dplyr/versions/0.7.8
 
-* library(zoo) # moving average (vielleicht Beispiel dazu)
-* library(knitr) # create HTML report
-* library(kableExtra) # create nice looking HTML tables
-* library(plotly) # dynamic plots in R
-* library(RODBC) # connect to Access Database
-* library(htmltools)
-* library(xts)
+* library(zoo): regular and irregular time series    
+https://www.rdocumentation.org/packages/zoo/versions/1.8-8
 
+* library(knitr): dynamic report generation    
+https://www.rdocumentation.org/packages/knitr/versions/1.29
+
+* library(tidyverse):
+    * library(ggplot2): creating graphics
+    * library(plotly): dynamic plots in R
+
+* library(RODBC) # connect to Access Database
+
+* library(xts): handling of R's different time-based data    
     https://cran.r-project.org/web/packages/xts/vignettes/xts.pdf
 
 * library(plyr)
@@ -98,15 +101,17 @@ https://www.r-bloggers.com/how-to-write-your-own-r-package-and-publish-it-on-cra
 
 # Stackoverflow
 
-_Linear Interpolation_
-
+_Linear Interpolation_    
 https://stackoverflow.com/questions/16011790/add-missing-xts-zoo-data-with-linear-interpolation-in-r
 
 
-_Reshaping data from long to wide format_
-
+_Reshaping data from long to wide format_    
 https://stackoverflow.com/questions/5890584/how-to-reshape-data-from-long-to-wide-format
 https://uc-r.github.io/tidyr
+
+
+_moving average_    
+https://stackoverflow.com/questions/16193333/moving-average-of-previous-three-values-in-r
 
 # R-Markdown
 
@@ -130,3 +135,4 @@ _dplyr <-> conflicts plyr_
 
 You have loaded plyr after dplyr - this is likely to cause problems.
 If you need functions from both plyr and dplyr, please load plyr first, then dplyr
+
