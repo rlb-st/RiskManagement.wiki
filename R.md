@@ -8,9 +8,9 @@
 
 
 # RStudio
+
 **später genauer beschreiben**
-* dplyr <-> conflicts plyr - You have loaded plyr after dplyr - this is likely to cause problems.
-If you need functions from both plyr and dplyr, please load plyr first, then dplyr:
+
 
 * gglplot2
 - alles mit xts
@@ -68,10 +68,13 @@ https://slides.yihui.org/2019-dahshu-rmarkdown#27
 
 # Hints
 
-_um den lezten Tag im Monat zu erhalten, damit sequenz am 1. tag des monats anfängt:_
+_Sequenz soll am ersten des Monats anfange, über längeren Zeitraum:_
 
-dates <- seq(min(data_test$DATA_OSS) +1, 
+    dates <- seq(min(data_test$DATA_OSS) +1, 
              max(data_test$DATA_OSS) +1, 
              by= "1 month") -1
 
+_dplyr <-> conflicts plyr_
 
+You have loaded plyr after dplyr - this is likely to cause problems.
+If you need functions from both plyr and dplyr, please load plyr first, then dplyr:
