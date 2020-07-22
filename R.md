@@ -66,6 +66,10 @@ https://bookdown.org/yihui/rmarkdown/
 
 https://slides.yihui.org/2019-dahshu-rmarkdown#27
 
+_Style Guide for R_
+
+http://adv-r.had.co.nz/Style.html 
+
 # Hints
 
 _Sequenz soll am ersten des Monats anfange, über längeren Zeitraum:_
