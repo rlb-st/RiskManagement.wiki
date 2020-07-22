@@ -1,11 +1,9 @@
-_Logic of Risk_
-
+_Logic of Risk_    
 https://www.youtube.com/channel/UC_0XoTuNrd_B7V0S7Q0FoVA/playlists 
 
-_Podcast ECB_
-
+_Podcast ECB_    
 https://www.ecb.europa.eu/press/tvservices/podcast/html/index.en.html 
 
-_Unicredit Research_
 
+_Unicredit Research_    
 https://www.unicreditresearch.eu/
