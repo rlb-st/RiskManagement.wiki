@@ -1,10 +1,14 @@
 
 ##### Contents  
+[Externe Verknüpfungen](#externe-verknüpfungen)      
 [Pivot Tables - Gruppierung von Zahlen und Datumswerten](#pivot-tables-gruppierung-von-zahlen-und-datumswerten)  
 [Achsenbeschriftung Excel beidseitig](#achsenbeschriftung-excel-beidseitig)  
 [Matrix Formeln](#matrix-formeln)      
 [String Functions](#string-functions)  
 
+#### Externe Verknüpfungen
+
+https://www.tabellenexperte.de/die-suche-nach-der-externen-verknuepfung/
 
 ### YouTube
 
