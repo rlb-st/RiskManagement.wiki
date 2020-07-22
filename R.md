@@ -1,0 +1,42 @@
+# RStudio
+
+**Important Packages for R use** -> später genauer beschreiben
+* dplyr <-> conflicts plyr - You have loaded plyr after dplyr - this is likely to cause problems.
+If you need functions from both plyr and dplyr, please load plyr first, then dplyr:
+
+* gglplot2
+-alles mit xts
+-lapply
+
+_um den lezten Tag im Monat zu erhalten, damit sequenz am 1. tag des monats anfängt:_
+
+dates <- seq(min(data_test$DATA_OSS) +1, 
+             max(data_test$DATA_OSS) +1, 
+             by= "1 month") -1
+
+# R Packages
+
+https://cran.r-project.org/web/packages/xts/vignettes/xts.pdf
+
+https://cran.r-project.org/web/packages/readxl/readxl.pdf
+
+https://www.rdocumentation.org/packages/dplyr/versions/0.7.8
+
+
+# R-bloggers
+
+https://www.r-bloggers.com/writing-functions-to-automate-repetitive-plotting-tasks-in-ggplot2/
+
+https://www.r-bloggers.com/stringdist-0-9-6-on-cran-new-features/
+
+https://www.r-bloggers.com/how-to-write-your-own-r-package-and-publish-it-on-cran/
+
+https://www.r-bloggers.com/stringdist-0-9-6-on-cran-new-features/
+
+https://www.r-bloggers.com/how-to-write-your-own-r-package-and-publish-it-on-cran/
+
+# Stackoverflow
+
+https://stackoverflow.com/questions/16011790/add-missing-xts-zoo-data-with-linear-interpolation-in-r
+
+
