@@ -61,11 +61,11 @@ _noch einzufügen:_
 
 ### Useful packages for Data Analysis
 
-* library(readxl) # read data from BBG
+* library(readxl):  read data from Excel
 
     https://cran.r-project.org/web/packages/readxl/readxl.pdf
 
-* library(dplyr) # manipulate data
+* library(dplyr): manipulate data
 
     https://www.rdocumentation.org/packages/dplyr/versions/0.7.8
 
