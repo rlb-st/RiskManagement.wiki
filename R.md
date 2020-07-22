@@ -74,16 +74,18 @@ https://www.rdocumentation.org/packages/zoo/versions/1.8-8
 https://www.rdocumentation.org/packages/knitr/versions/1.29
 
 * library(tidyverse):
-    * library(ggplot2): creating graphics
-    * library(plotly): dynamic plots in R
+    * library(ggplot2): creating graphics    
+    https://www.rdocumentation.org/packages/ggplot2/versions/3.3.2
+    * library(plotly): dynamic plots in R    
+    https://www.rdocumentation.org/packages/plotly/versions/4.9.2.1
+    
+* library(RODBC): connect to database    
+    https://www.rdocumentation.org/packages/RODBC/versions/1.3-17
 
-* library(RODBC) # connect to Access Database
-
-* library(xts): handling of R's different time-based data    
+* library(xts): handling of R's different time-based data    (merge.xts, apply.monthly)     
     https://cran.r-project.org/web/packages/xts/vignettes/xts.pdf
 
-* library(plyr)
-
+* library(plyr)    
     https://www.rdocumentation.org/packages/plyr/versions/1.8.4/topics/join
 
 
@@ -110,7 +112,7 @@ https://stackoverflow.com/questions/5890584/how-to-reshape-data-from-long-to-wid
 https://uc-r.github.io/tidyr
 
 
-_moving average_    
+_Moving average_    
 https://stackoverflow.com/questions/16193333/moving-average-of-previous-three-values-in-r
 
 # R-Markdown
