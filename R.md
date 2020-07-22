@@ -30,14 +30,15 @@ If you need functions from both plyr and dplyr, please load plyr first, then dpl
 
     https://www.rdocumentation.org/packages/dplyr/versions/0.7.8
 
-* library(zoo) # moving average
+* library(zoo) # moving average (vielleicht Beispiel dazu)
 * library(knitr) # create HTML report
 * library(kableExtra) # create nice looking HTML tables
 * library(plotly) # dynamic plots in R
 * library(RODBC) # connect to Access Database
 * library(htmltools)
+* library(xts)
 
-https://cran.r-project.org/web/packages/xts/vignettes/xts.pdf
+    https://cran.r-project.org/web/packages/xts/vignettes/xts.pdf
 
 
 
