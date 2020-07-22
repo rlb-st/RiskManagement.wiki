@@ -108,7 +108,7 @@ https://stackoverflow.com/questions/16011790/add-missing-xts-zoo-data-with-linea
 
 
 _Reshaping data from long to wide format_    
-https://stackoverflow.com/questions/5890584/how-to-reshape-data-from-long-to-wide-format
+https://stackoverflow.com/questions/5890584/how-to-reshape-data-from-long-to-wide-format    
 https://uc-r.github.io/tidyr
 
 
@@ -127,14 +127,14 @@ http://adv-r.had.co.nz/Style.html
 
 # Hints
 
-_Sequenz soll am ersten des Monats anfange, über längeren Zeitraum:_
+_Sequenz mit Start Monatsende_
 
     dates <- seq(min(data_test$DATA_OSS) +1, 
              max(data_test$DATA_OSS) +1, 
              by= "1 month") -1
 
-_dplyr <-> conflicts plyr_
+_dplyr conflict with plyr_
 
-You have loaded plyr after dplyr - this is likely to cause problems.
-If you need functions from both plyr and dplyr, please load plyr first, then dplyr
+        You have loaded plyr after dplyr - this is likely to cause problems.
+        If you need functions from both plyr and dplyr, load plyr first, then dplyr
 
