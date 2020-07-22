@@ -26,8 +26,9 @@ alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 
 **später genauer beschreiben**
 
+_noch einzufügen:_
 
-* gglplot2
+- gglplot2
 - alles mit xts
 - lapply
 - tidyverse
