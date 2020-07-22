@@ -36,25 +36,17 @@ alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 
 https://slides.yihui.org/2019-dahshu-rmarkdown#1
 
+_Style Guide for R_    
+http://adv-r.had.co.nz/Style.html 
+
 
 ### Quantitative Finance Applications
 
-#### Term Structure for Interest Rates
+##### Term Structure for Interest Rates
 
 https://blog.revolutionanalytics.com/2014/06/quantitative-finance-applications-in-r-6-constructing-a-term-structure-of-interest-rates-using-r-par.html
 
 https://www.r-bloggers.com/quantitative-finance-applications-in-r-7-constructing-a-term-structure-of-interest-rates-using-r-part-2-of-2/
-
-
-
-**später genauer beschreiben**
-
-_noch einzufügen:_
-
-- gglplot2
-- alles mit xts
-- lapply
-- tidyverse
 
 
 # R-Packages
@@ -84,6 +76,9 @@ https://www.rdocumentation.org/packages/knitr/versions/1.29
 
 * library(xts): handling of R's different time-based data    (merge.xts, apply.monthly)     
     https://cran.r-project.org/web/packages/xts/vignettes/xts.pdf
+
+* library(lapply): applying function over a list or vector   
+    https://www.rdocumentation.org/packages/base/versions/3.6.2/topics/lapply
 
 * library(plyr)    
     https://www.rdocumentation.org/packages/plyr/versions/1.8.4/topics/join
@@ -121,16 +116,13 @@ https://bookdown.org/yihui/rmarkdown/
 
 https://slides.yihui.org/2019-dahshu-rmarkdown#27
 
-_Style Guide for R_
-
-http://adv-r.had.co.nz/Style.html 
 
 # Hints
 
 _Sequenz mit Start Monatsende_
 
-    dates <- seq(min(data_test$DATA_OSS) +1, 
-             max(data_test$DATA_OSS) +1, 
+    dates <- seq(min(start_date) +1, 
+             max(stop_date) +1, 
              by= "1 month") -1
 
 _dplyr conflict with plyr_
