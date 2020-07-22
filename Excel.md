@@ -4,7 +4,8 @@
 [Pivot Tables - Gruppierung von Zahlen und Datumswerten](#pivot-tables-gruppierung-von-zahlen-und-datumswerten)  
 [Achsenbeschriftung Excel beidseitig](#achsenbeschriftung-excel-beidseitig)  
 [Matrix Formeln](#matrix-formeln)      
-[String Functions](#string-functions)  
+[String Functions](#string-functions)      
+[Plotting a 3D graph in Excel](#plotting-a-3d-graph-in-excel)   
 
 #### Externe Verknüpfungen
 
@@ -33,6 +34,12 @@ alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 
 
 ##### String Functions
+
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=KJ1lnTZD7tM
+" target="_blank"><img src="http://img.youtube.com/vi/KJ1lnTZD7tM/0.jpg" 
+alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
+
+##### Plotting a 3D graph in Excel
 
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=KJ1lnTZD7tM
 " target="_blank"><img src="http://img.youtube.com/vi/KJ1lnTZD7tM/0.jpg" 
