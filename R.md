@@ -40,7 +40,9 @@ https://slides.yihui.org/2019-dahshu-rmarkdown#1
 ### Quantitative Finance Applications
 
 #### Term Structure for Interest Rates
+
 https://blog.revolutionanalytics.com/2014/06/quantitative-finance-applications-in-r-6-constructing-a-term-structure-of-interest-rates-using-r-par.html
+
 https://www.r-bloggers.com/quantitative-finance-applications-in-r-7-constructing-a-term-structure-of-interest-rates-using-r-part-2-of-2/
 
 
@@ -57,7 +59,7 @@ _noch einzufügen:_
 
 # R-Packages
 
-### useful packages for Data Analysis
+### Useful packages for Data Analysis
 
 * library(readxl) # read data from BBG
 
@@ -76,6 +78,9 @@ _noch einzufügen:_
 * library(xts)
 
     https://cran.r-project.org/web/packages/xts/vignettes/xts.pdf
+
+* library(plyr)
+
     https://www.rdocumentation.org/packages/plyr/versions/1.8.4/topics/join
 
 
