@@ -103,4 +103,4 @@ _Sequenz soll am ersten des Monats anfange, über längeren Zeitraum:_
 _dplyr <-> conflicts plyr_
 
 You have loaded plyr after dplyr - this is likely to cause problems.
-If you need functions from both plyr and dplyr, please load plyr first, then dplyr:
+If you need functions from both plyr and dplyr, please load plyr first, then dplyr
