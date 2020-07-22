@@ -55,9 +55,7 @@ _noch einzufügen:_
 * library(xts)
 
     https://cran.r-project.org/web/packages/xts/vignettes/xts.pdf
-
-
-
+    https://www.rdocumentation.org/packages/plyr/versions/1.8.4/topics/join
 
 
 # R-Bloggers
@@ -74,7 +72,15 @@ https://www.r-bloggers.com/how-to-write-your-own-r-package-and-publish-it-on-cra
 
 # Stackoverflow
 
+_Linear Interpolation_
+
 https://stackoverflow.com/questions/16011790/add-missing-xts-zoo-data-with-linear-interpolation-in-r
+
+
+_reshaping Data from long to wide format_
+
+https://stackoverflow.com/questions/5890584/how-to-reshape-data-from-long-to-wide-format
+
 
 # R-Markdown
 
