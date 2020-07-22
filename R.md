@@ -1,5 +1,5 @@
 ##### Contents  
-[R Studio](#rstudio)  
+[R Studio General](#rstudio-general)  
 [R Packages](#r-packages)  
 [R-Bloggers](#r-bloggers)    
 [Stackoverflow](#stackoverflow)   
@@ -7,7 +7,22 @@
 [Hints](#hints)  
 
 
-# RStudio
+# RStudio General
+
+
+### Gather and Spread Functions (from tidyr)
+
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=DiflCZDncOE
+" target="_blank"><img src="http://img.youtube.com/vi/DiflCZDncOE/0.jpg" 
+alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
+
+### Sums & Means of Columns & Rows (colSums, rowSums, colMeans, rowMeans)
+
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=xFzSL2JHgko
+" target="_blank"><img src="http://img.youtube.com/vi/xFzSL2JHgko/0.jpg" 
+alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
+
+
 
 **später genauer beschreiben**
 
