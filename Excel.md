@@ -1,7 +1,7 @@
 
 ##### Contents  
 [Pivot Tables - Gruppierung von Zahlen und Datumswerten](#pivot-tables-gruppierung-von-zahlen-und-datumswerten)  
-[Achsenbeschriftung Excel beidseitig](_achsenbeschriftung-excel-beidseitig_)  
+[Achsenbeschriftung Excel beidseitig](##achsenbeschriftung-excel-beidseitig)  
 [Matrix Formeln](#matrix-formeln)      
 
 # YouTube
@@ -11,9 +11,9 @@
 https://www.youtube.com/watch?v=LNCA4Uj36Fs
 
 
-_Achsenbeschriftung Excel beidseitig_
+# Achsenbeschriftung Excel beidseitig
 
 
-# Matrix Formeln
+## Matrix Formeln
 
 https://www.youtube.com/watch?v=dJRZmtRxAM8 
