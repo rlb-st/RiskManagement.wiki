@@ -80,7 +80,7 @@ https://stackoverflow.com/questions/16011790/add-missing-xts-zoo-data-with-linea
 _reshaping Data from long to wide format_
 
 https://stackoverflow.com/questions/5890584/how-to-reshape-data-from-long-to-wide-format
-
+https://uc-r.github.io/tidyr
 
 # R-Markdown
 
