@@ -7,7 +7,8 @@ _General_
 alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 
 https://docs.github.com/en    
-https://guides.github.com/features/mastering-markdown
+https://docs.github.com/en/github/writing-on-github/basic-writing-and-formatting-syntax  
+https://guides.github.com/features/mastering-markdown  
 
 _Cheatsheet_
 
