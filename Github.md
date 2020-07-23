@@ -7,9 +7,10 @@ _General_
 alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 
 https://docs.github.com/en    
-https://docs.github.com/en/github/writing-on-github/basic-writing-and-formatting-syntax  
 https://guides.github.com/features/mastering-markdown  
 
-_Cheatsheet_
+_Formatting_    
+https://docs.github.com/en/github/writing-on-github/basic-writing-and-formatting-syntax  
 
+_Cheatsheet_    
 https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
