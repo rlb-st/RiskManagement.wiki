@@ -32,15 +32,12 @@ alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 " target="_blank"><img src="http://img.youtube.com/vi/xFzSL2JHgko/0.jpg" 
 alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 
-### 15 Tips on Making Better Use of R Markdown
-
-https://slides.yihui.org/2019-dahshu-rmarkdown#1
-
 _Style Guide for R_    
 http://adv-r.had.co.nz/Style.html 
 
 _Creating corporate design in ggplot2_    
 https://drsimonj.svbtle.com/creating-corporate-colour-palettes-for-ggplot2#package-your-work_2
+
 
 ### Quantitative Finance Applications
 
@@ -122,6 +119,13 @@ https://www.r-bloggers.com/how-to-create-powerpoint-reports-with-r/
 https://bookdown.org/yihui/rmarkdown/
 
 https://slides.yihui.org/2019-dahshu-rmarkdown#27
+
+### 15 Tips on Making Better Use of R Markdown
+
+https://slides.yihui.org/2019-dahshu-rmarkdown#1
+
+_Creating new headings and outputs in RMarkdown_    
+https://www.r-bloggers.com/programmatically-create-new-headings-and-outputs-in-rmarkdown/
 
 
 # Hints
