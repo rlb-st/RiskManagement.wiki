@@ -39,6 +39,8 @@ https://slides.yihui.org/2019-dahshu-rmarkdown#1
 _Style Guide for R_    
 http://adv-r.had.co.nz/Style.html 
 
+_Creating corporate design for ggplot_    
+https://drsimonj.svbtle.com/creating-corporate-colour-palettes-for-ggplot2#package-your-work_2
 
 ### Quantitative Finance Applications
 
