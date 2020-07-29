@@ -112,6 +112,11 @@ https://uc-r.github.io/tidyr
 _Moving average_    
 https://stackoverflow.com/questions/16193333/moving-average-of-previous-three-values-in-r
 
+
+# Create PowerPoint reports with R      
+ 
+https://www.r-bloggers.com/how-to-create-powerpoint-reports-with-r/    
+
 # R-Markdown
 
 https://bookdown.org/yihui/rmarkdown/
