@@ -113,6 +113,7 @@ https://stackoverflow.com/questions/16193333/moving-average-of-previous-three-va
 # Create PowerPoint reports with R      
  
 https://www.r-bloggers.com/how-to-create-powerpoint-reports-with-r/    
+https://rpubs.com/mclaire19/ggplot2-custom-themes   
 
 # R-Markdown
 
