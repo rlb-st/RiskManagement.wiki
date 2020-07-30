@@ -114,6 +114,7 @@ https://stackoverflow.com/questions/16193333/moving-average-of-previous-three-va
  
 https://www.r-bloggers.com/how-to-create-powerpoint-reports-with-r/    
 https://rpubs.com/mclaire19/ggplot2-custom-themes    
+#### Export PowerPoint
 https://davidgohel.github.io/officer/articles/offcran/powerpoint.html  
 
 # R-Markdown
