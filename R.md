@@ -128,7 +128,8 @@ https://slides.yihui.org/2019-dahshu-rmarkdown#27
 https://slides.yihui.org/2019-dahshu-rmarkdown#1
 
 _Creating new headings and outputs in RMarkdown_    
-https://www.r-bloggers.com/programmatically-create-new-headings-and-outputs-in-rmarkdown/
+https://www.r-bloggers.com/programmatically-create-new-headings-and-outputs-in-rmarkdown/    
+https://github.com/ricardo-bion/ggtech    
 
 
 # Hints
