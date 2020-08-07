@@ -85,15 +85,14 @@ https://www.rdocumentation.org/packages/knitr/versions/1.29
 
 # R-Bloggers
 
+_Automating Repetitive Plotting Tasks in ggplot2_    
 https://www.r-bloggers.com/writing-functions-to-automate-repetitive-plotting-tasks-in-ggplot2/
 
-https://www.r-bloggers.com/stringdist-0-9-6-on-cran-new-features/
+_String_
+https://www.r-bloggers.com/stringdist-0-9-6-on-cran-new-features/    
 
-https://www.r-bloggers.com/how-to-write-your-own-r-package-and-publish-it-on-cran/
-
-https://www.r-bloggers.com/stringdist-0-9-6-on-cran-new-features/
-
-https://www.r-bloggers.com/how-to-write-your-own-r-package-and-publish-it-on-cran/
+_Writing own package and publishing it on cran_    
+https://www.r-bloggers.com/how-to-write-your-own-r-package-and-publish-it-on-cran/    
 
 
 # Manipulation of Images with magick-package
