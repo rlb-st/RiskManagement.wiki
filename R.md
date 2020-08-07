@@ -95,6 +95,12 @@ https://www.r-bloggers.com/stringdist-0-9-6-on-cran-new-features/
 
 https://www.r-bloggers.com/how-to-write-your-own-r-package-and-publish-it-on-cran/
 
+
+# Manipulation of Images with magick-package
+https://cran.r-project.org/web/packages/magick/vignettes/intro.html    
+https://www.r-bloggers.com/basic-manipulation-of-gif-frames-with-magick/
+
+
 # Stackoverflow
 
 _Linear Interpolation_    
