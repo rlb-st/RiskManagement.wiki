@@ -1,11 +1,13 @@
 ##### Contents  
 [R Studio General](#rstudio-general)  
 [R Packages](#r-packages)  
-[R-Bloggers](#r-bloggers)    
-[Stackoverflow](#stackoverflow)   
+[R-Bloggers](#r-bloggers)   
+[Manipulation of images](#manipulation-of-images-(magick-package))     
+[Stackoverflow](#stackoverflow)  
+[PowerPoint Reports](#create-powerpoint-reports-with-r)      
 [R Markdown](#r-markdown)  
 [Hints](#hints)  
-
+   
 
 # RStudio General
 
@@ -95,7 +97,7 @@ _Writing own package and publishing it on cran_
 https://www.r-bloggers.com/how-to-write-your-own-r-package-and-publish-it-on-cran/    
 
 
-# Manipulation of Images with magick-package
+# Manipulation of images (magick package)
 https://cran.r-project.org/web/packages/magick/vignettes/intro.html    
 https://www.r-bloggers.com/basic-manipulation-of-gif-frames-with-magick/
 
