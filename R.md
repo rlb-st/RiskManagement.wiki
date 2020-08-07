@@ -88,7 +88,7 @@ https://www.rdocumentation.org/packages/knitr/versions/1.29
 _Automating Repetitive Plotting Tasks in ggplot2_    
 https://www.r-bloggers.com/writing-functions-to-automate-repetitive-plotting-tasks-in-ggplot2/
 
-_String_
+_Compute string distances and approximate text matching between character vectors (stringdist)_
 https://www.r-bloggers.com/stringdist-0-9-6-on-cran-new-features/    
 
 _Writing own package and publishing it on cran_    
