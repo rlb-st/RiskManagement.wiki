@@ -143,6 +143,9 @@ _Creating new headings and outputs in RMarkdown_
 https://www.r-bloggers.com/programmatically-create-new-headings-and-outputs-in-rmarkdown/    
 https://github.com/ricardo-bion/ggtech    
 
+### Efficient Data Management
+
+https://www.mzes.uni-mannheim.de/socialsciencedatalab/article/efficient-data-r/
 
 # Hints
 
