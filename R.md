@@ -134,6 +134,11 @@ https://slides.yihui.org/2019-dahshu-rmarkdown#27
 
 https://slides.yihui.org/2019-dahshu-rmarkdown#1
 
+
+### Useful YAML options for generating HTML reports in R
+
+https://www.r-bloggers.com/useful-yaml-options-for-generating-html-reports-in-r/
+
 _Creating new headings and outputs in RMarkdown_    
 https://www.r-bloggers.com/programmatically-create-new-headings-and-outputs-in-rmarkdown/    
 https://github.com/ricardo-bion/ggtech    
