@@ -141,7 +141,10 @@ https://www.r-bloggers.com/useful-yaml-options-for-generating-html-reports-in-r/
 
 _Creating new headings and outputs in RMarkdown_    
 https://www.r-bloggers.com/programmatically-create-new-headings-and-outputs-in-rmarkdown/    
-https://github.com/ricardo-bion/ggtech    
+https://github.com/ricardo-bion/ggtech   
+
+_Shortcut for code chunk (```) in RMarkdown_   
+CTRL + ALT + I
 
 ### Efficient Data Management
 
