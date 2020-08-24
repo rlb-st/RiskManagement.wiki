@@ -21,6 +21,10 @@ alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 " target="_blank"><img src="http://img.youtube.com/vi/n8kYa9vu1l8/0.jpg" 
 alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 
+3. <a href="http://www.youtube.com/watch?feature=player_embedded&v=h29g21z0a68
+" target="_blank"><img src="http://img.youtube.com/vi/h29g21z0a68/0.jpg" 
+alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
+
 
 ### Gather and Spread Functions (from tidyr)
 
@@ -32,6 +36,12 @@ alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=xFzSL2JHgko
 " target="_blank"><img src="http://img.youtube.com/vi/xFzSL2JHgko/0.jpg" 
+alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>    
+
+### Regular Expressions in R    
+
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=q8SzNKib5-4
+" target="_blank"><img src="http://img.youtube.com/vi/q8SzNKib5-4/0.jpg" 
 alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 
 _Style Guide for R_    
