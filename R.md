@@ -25,6 +25,8 @@ alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 " target="_blank"><img src="http://img.youtube.com/vi/h29g21z0a68/0.jpg" 
 alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 
+Custom Discrete Color Scales for ggplot2
+https://www.garrickadenbuie.com/blog/custom-discrete-color-scales-for-ggplot2/
 
 ### Gather and Spread Functions (from tidyr)
 
