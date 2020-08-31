@@ -7,3 +7,6 @@ https://www.ecb.europa.eu/press/tvservices/podcast/html/index.en.html
 
 _Unicredit Research_    
 https://www.unicreditresearch.eu/
+
+_Machine Learning for Factor Investing_    
+http://www.mlfactor.com/preface.html 
