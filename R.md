@@ -1,4 +1,5 @@
 ##### Contents  
+[R Ressourcenüberblick](#r-ressourcen) 
 [R Studio General](#rstudio-general)  
 [R Packages](#r-packages)  
 [R-Bloggers](#r-bloggers)   
@@ -8,6 +9,16 @@
 [R Markdown](#r-markdown)  
 [Hints](#hints)  
    
+
+# R Ressourcenüberblick
+
+### Big Book of R
+
+Sammlung sehr vieler Ressourcen zu R sowie zu Anwendungen in spezifischen Themengebieten mit R.
+
+https://www.bigbookofr.com/r-markdown.html#pimp-my-rmd-a-few-tips-for-r-markdown  
+
+
 
 # RStudio General
 
