@@ -1,6 +1,6 @@
 ##### Contents  
-[R Ressourcenüberblick](#r-ressourcen) 
-[R Studio General](#rstudio-general)  
+[R Ressourcenüberblick](#r-ressourcen)   
+[R Studio General](#rstudio-general)    
 [R Packages](#r-packages)  
 [R-Bloggers](#r-bloggers)   
 [Manipulation of images](#manipulation-of-images-(magick-package))     
