@@ -146,6 +146,8 @@ https://slides.yihui.org/2019-dahshu-rmarkdown#27
 
 https://slides.yihui.org/2019-dahshu-rmarkdown#1
 
+### Advanced R Markdown
+https://slides.yihui.org/2019-rstudio-conf-rmarkdown-workshop.html#1
 
 ### Useful YAML options for generating HTML reports in R
 
