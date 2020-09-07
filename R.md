@@ -5,7 +5,7 @@
 [R-Bloggers](#r-bloggers)   
 [Manipulation of images](#manipulation-of-images-(magick-package))     
 [Stackoverflow](#stackoverflow)   
-[Line graph mit ggplot](#Create a line graph with ggplot)  
+[Line graph mit ggplot](#Create-a-line-graph-with-ggplot)  
 [PowerPoint Reports](#create-powerpoint-reports-with-r)      
 [R Markdown](#r-markdown)  
 [Hints](#hints)  
