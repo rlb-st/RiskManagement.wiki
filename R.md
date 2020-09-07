@@ -139,6 +139,8 @@ https://uc-r.github.io/tidyr
 _Moving average_    
 https://stackoverflow.com/questions/16193333/moving-average-of-previous-three-values-in-r
 
+# Create a line graph with ggplot
+https://www.r-bloggers.com/create-a-line-graph-with-ggplot/?utm_source=feedburner&utm_medium=email&utm_campaign=Feed%3A+RBloggers+%28R+bloggers%29
 
 # Create PowerPoint reports with R      
  
