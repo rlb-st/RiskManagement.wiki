@@ -20,6 +20,12 @@ Sammlung sehr vieler Ressourcen zu R sowie zu Anwendungen in spezifischen Themen
 https://www.bigbookofr.com/r-markdown.html#pimp-my-rmd-a-few-tips-for-r-markdown  
 
 
+### R Automatisierungen
+
+Automatisiuerng mit R
+
+http://theautomatic.net/
+
 
 # RStudio General
 
