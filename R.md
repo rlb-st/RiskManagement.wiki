@@ -29,6 +29,10 @@ http://theautomatic.net/
 
 # RStudio General
 
+### Creating corporate ggplot2 theme
+https://austinwehrwein.com/tutorials/corporatethemes/
+
+
 ### Plotting with ggplot2
 
 1. <a href="http://www.youtube.com/watch?feature=player_embedded&v=HeqHMM4ziXA
