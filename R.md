@@ -13,8 +13,11 @@
 
 # R Ressourcenüberblick
 
-### Big Book of R
+### R Programming for Data Science
+https://bookdown.org/rdpeng/rprogdatascience/
 
+
+### Big Book of R
 Sammlung sehr vieler Ressourcen zu R sowie zu Anwendungen in spezifischen Themengebieten mit R.
 
 https://www.bigbookofr.com/r-markdown.html#pimp-my-rmd-a-few-tips-for-r-markdown  
