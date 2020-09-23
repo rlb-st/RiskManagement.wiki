@@ -163,6 +163,9 @@ https://rpubs.com/mclaire19/ggplot2-custom-themes
 #### Export PowerPoint
 https://davidgohel.github.io/officer/articles/offcran/powerpoint.html  
 
+#### Automated Power Point Reporting with R
+https://www.r-bloggers.com/2020/09/how-to-automate-powerpoint-slidedecks-with-r/?utm_source=feedburner&utm_medium=email&utm_campaign=Feed%3A+RBloggers+%28R+bloggers%29
+
 # R-Markdown
 
 https://bookdown.org/yihui/rmarkdown/
