@@ -22,6 +22,11 @@ Sammlung sehr vieler Ressourcen zu R sowie zu Anwendungen in spezifischen Themen
 
 https://www.bigbookofr.com/r-markdown.html#pimp-my-rmd-a-few-tips-for-r-markdown  
 
+### Advanced Statistical Computing with R
+This is a public-facing version of a new course (STAT 431) at Cal Poly taught by Dr. Kelly Bodwin and Dr. Hunter Glanz.
+This 9-week course is fully virtual and asynchronous. We would like to invite you to join along with us and our students.
+
+https://cal-poly-advanced-r.github.io/STAT-431/
 
 ### R Automatisierungen
 
