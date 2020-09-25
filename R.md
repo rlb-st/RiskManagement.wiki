@@ -16,6 +16,13 @@
 ### R Programming for Data Science
 https://bookdown.org/rdpeng/rprogdatascience/
 
+### How to Connect R with SQL
+https://www.r-bloggers.com/2020/09/how-to-connect-r-with-sql/?utm_source=feedburner&utm_medium=email&utm_campaign=Feed%3A+RBloggers+%28R+bloggers%29
+
+### Running an R Script on a Schedule
+https://www.r-bloggers.com/2020/09/running-an-r-script-on-a-schedule-gitlab/?utm_source=feedburner&utm_medium=email&utm_campaign=Feed%3A+RBloggers+%28R+bloggers%29
+
+https://www.r-bloggers.com/2020/09/running-an-r-script-on-a-schedule-gh-actions/?utm_source=feedburner&utm_medium=email&utm_campaign=Feed%3A+RBloggers+%28R+bloggers%29
 
 ### Big Book of R
 Sammlung sehr vieler Ressourcen zu R sowie zu Anwendungen in spezifischen Themengebieten mit R.
