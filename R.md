@@ -13,6 +13,9 @@
 
 # R Ressourcenüberblick
 
+### Companies using R
+https://github.com/ThinkR-open/companies-using-r
+
 ### BBC Visual and Data Journalism cookbook for R graphics
 https://bbc.github.io/rcookbook/#make_changes_to_the_axes
 
