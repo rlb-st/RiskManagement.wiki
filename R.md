@@ -13,6 +13,9 @@
 
 # R Ressourcenüberblick
 
+### Building a Simple Pipeline in R
+https://mathewanalytics.com/building-a-simple-pipeline-in-r/
+
 ### Companies using R
 https://github.com/ThinkR-open/companies-using-r
 
