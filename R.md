@@ -13,6 +13,9 @@
 
 # R Ressourcenüberblick
 
+### Fundamentals of Data Visualization
+https://clauswilke.com/dataviz/
+
 ### How to Automate Excel with R
 https://www.r-bloggers.com/2020/10/how-to-automate-excel-with-r/?utm_source=feedburner&utm_medium=email&utm_campaign=Feed%3A+RBloggers+%28R+bloggers%29
 
