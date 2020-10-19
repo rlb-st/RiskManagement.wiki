@@ -221,7 +221,22 @@ CTRL + ALT + I
 
 https://www.mzes.uni-mannheim.de/socialsciencedatalab/article/efficient-data-r/
 
-# Hints
+# R Hints
+
+_Create Lag mit dplyr_
+
+    library(dplyr)
+library(purrr)
+
+lag_multiple <- function(x, n_vec){
+  map(n_vec, lag, x = x) %>%
+    set_names(paste0("lag", n_vec)) %>%
+    as_tibble()
+}
+
+tibble(x = 1:30) %>%
+  mutate(lag_multiple(x, 1:5))
+
 
 _Sequenz mit Start Monatsende_
 
