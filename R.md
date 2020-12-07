@@ -13,6 +13,9 @@
 
 # R Ressourcenüberblick
 
+### Advanced R Course
+https://privefl.github.io/advr38book/performance.html#early-advice
+
 ### Fundamentals of Data Visualization
 https://clauswilke.com/dataviz/
 
