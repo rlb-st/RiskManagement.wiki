@@ -13,6 +13,9 @@
 
 # R Ressourcenüberblick
 
+
+### A ggplot2 tutorial for beautiful plotting in R
+https://cedricscherer.netlify.app/2019/08/05/a-ggplot2-tutorial-for-beautiful-plotting-in-r/#style
 ### Advanced R Course
 https://privefl.github.io/advr38book/performance.html#early-advice
 
