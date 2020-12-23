@@ -13,6 +13,11 @@
 
 # R Ressourcenüberblick
 
+### How to Make Stunning Bar Charts in R: A Complete Guide with ggplot2
+https://appsilon.com/ggplot2-bar-charts/
+
+### How to Make Stunning Scatter Plots in R: A Complete Guide with ggplot2
+https://www.r-bloggers.com/2020/12/how-to-make-stunning-scatter-plots-in-r-a-complete-guide-with-ggplot2/?utm_source=feedburner&utm_medium=email&utm_campaign=Feed%3A+RBloggers+%28R+bloggers%29
 
 ### A ggplot2 tutorial for beautiful plotting in R
 https://cedricscherer.netlify.app/2019/08/05/a-ggplot2-tutorial-for-beautiful-plotting-in-r/#style
