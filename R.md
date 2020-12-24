@@ -13,6 +13,10 @@
 
 # R Ressourcenüberblick
 
+### Using the tidyverse with dbs
+https://sciencificity-blog.netlify.app/posts/2020-12-20-using-the-tidyverse-with-dbs-partii/
+
+
 ### How to Make Stunning Bar Charts in R: A Complete Guide with ggplot2
 https://appsilon.com/ggplot2-bar-charts/
 
