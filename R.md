@@ -13,6 +13,9 @@
 
 # R Ressourcenüberblick
 
+### Making R Files Executable
+http://www.r-datacollection.com/blog/making-r-files-executable/
+
 ### Using the tidyverse with dbs
 https://sciencificity-blog.netlify.app/posts/2020-12-20-using-the-tidyverse-with-dbs-partii/
 
