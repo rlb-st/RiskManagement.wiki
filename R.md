@@ -13,6 +13,9 @@
 
 # R Ressourcenüberblick
 
+### Generating SQL with {dbplyr} and sqlfluff   
+https://emilyriederer.netlify.app/post/sql-generation/
+
 ### Making R Files Executable
 http://www.r-datacollection.com/blog/making-r-files-executable/
 
