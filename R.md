@@ -13,6 +13,9 @@
 
 # R Ressourcenüberblick
 
+### officeverse - Reporting from R in MS Office   
+https://ardata-fr.github.io/officeverse/index.html
+
 ### Generating SQL with {dbplyr} and sqlfluff   
 https://emilyriederer.netlify.app/post/sql-generation/
 
