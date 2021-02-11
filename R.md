@@ -13,6 +13,9 @@
 
 # R Ressourcenüberblick
 
+### Function to connect and run queries from R to SQL Server Database   
+https://github.com/whitneymichelle/ccconnectr/tree/master/R
+
 ### officeverse - Reporting from R in MS Office   
 https://ardata-fr.github.io/officeverse/index.html
 
