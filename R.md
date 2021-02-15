@@ -13,6 +13,10 @@
 
 # R Ressourcenüberblick
 
+### Building a ggplot2 theme    
+https://www.atorusresearch.com/building-a-ggplot2-theme/ 
+
+
 ### R Markdown Optimal Image Settings    
 https://www.jumpingrivers.com/blog/knitr-rmarkdown-image-size/ 
 
