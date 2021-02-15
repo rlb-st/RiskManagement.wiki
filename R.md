@@ -13,6 +13,9 @@
 
 # R Ressourcenüberblick
 
+### R SQL Server Import auf täglicher Basis    
+https://github.com/KKulma/scheduled-jobs/blob/master/daily-update-db.R
+
 ### Building a ggplot2 theme    
 https://www.atorusresearch.com/building-a-ggplot2-theme/ 
 
