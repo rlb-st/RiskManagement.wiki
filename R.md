@@ -13,6 +13,9 @@
 
 # R Ressourcenüberblick
 
+### R Markdown Optimal Image Settings    
+https://www.jumpingrivers.com/blog/knitr-rmarkdown-image-size/ 
+
 ### Function to connect and run queries from R to SQL Server Database   
 https://github.com/whitneymichelle/ccconnectr/tree/master/R
 
