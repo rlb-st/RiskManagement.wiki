@@ -13,6 +13,11 @@
 
 # R Ressourcenüberblick
 
+
+### Modern Data Science with R (incl. excellent Chapter about SQL)    
+https://mdsr-book.github.io/mdsr2e/ch-big.html#tools-for-bigger-data      
+
+
 ### R SQL Server Import auf täglicher Basis    
 https://github.com/KKulma/scheduled-jobs/blob/master/daily-update-db.R
 
