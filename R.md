@@ -13,6 +13,8 @@
 
 # R Ressourcenüberblick
 
+### Default knitr options and hooks    
+https://www.jumpingrivers.com/blog/knitr-default-options-settings-hooks/      
 
 ### Modern Data Science with R (incl. excellent Chapter about SQL)    
 https://mdsr-book.github.io/mdsr2e/ch-big.html#tools-for-bigger-data      
