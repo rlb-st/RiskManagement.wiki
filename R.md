@@ -13,6 +13,9 @@
 
 # R Ressourcenüberblick
 
+### Macros in the Shell: Integrating That Spreadsheet From Finance Into a Data Pipeline    
+https://www.bryanshalloway.com/2021/05/10/macros-in-the-shell-integrating-that-spreadsheet-from-finance-into-a-local-data-pipeline/     
+
 ### Default knitr options and hooks    
 https://www.jumpingrivers.com/blog/knitr-default-options-settings-hooks/      
 
